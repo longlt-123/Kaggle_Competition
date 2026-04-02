@@ -1,0 +1,8 @@
+numpy
+tensorflow
+matplotlib
+scikit-learn
+pandas
+seaborn
+torch
+xgboost
